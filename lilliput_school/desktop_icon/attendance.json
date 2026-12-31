@@ -1,0 +1,21 @@
+{
+ "app": "lilliput_school",
+ "bg_color": "gray",
+ "creation": "2026-07-01 16:13:26.550337",
+ "docstatus": 0,
+ "doctype": "Desktop Icon",
+ "hidden": 0,
+ "icon_image": "/files/attendance.png",
+ "icon_type": "Link",
+ "idx": 5,
+ "label": "Attendance",
+ "link_to": "Attendance",
+ "link_type": "Workspace Sidebar",
+ "modified": "2026-07-04 22:09:51.403510",
+ "modified_by": "Administrator",
+ "name": "Attendance",
+ "owner": "Administrator",
+ "restrict_removal": 0,
+ "roles": [],
+ "standard": 1
+}

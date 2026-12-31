@@ -1,0 +1,53 @@
+{
+ "app": "lilliput_school",
+ "creation": "2026-07-05 12:25:01.074689",
+ "docstatus": 0,
+ "doctype": "Workspace Sidebar",
+ "header_icon": "bus",
+ "idx": 0,
+ "items": [
+  {
+   "child": 0,
+   "collapsible": 1,
+   "icon": "bus",
+   "indent": 0,
+   "keep_closed": 0,
+   "label": "Bus Management",
+   "link_to": "Bus",
+   "link_type": "DocType",
+   "show_arrow": 0,
+   "type": "Link"
+  },
+  {
+   "child": 0,
+   "collapsible": 1,
+   "icon": "map-pinned",
+   "indent": 0,
+   "keep_closed": 0,
+   "label": "Bust Route ",
+   "link_to": "Bus Route",
+   "link_type": "DocType",
+   "show_arrow": 0,
+   "type": "Link"
+  },
+  {
+   "child": 0,
+   "collapsible": 1,
+   "icon": "user-check",
+   "indent": 0,
+   "keep_closed": 0,
+   "label": "Buss Student assigned ",
+   "link_to": "Student Bus Assignment",
+   "link_type": "DocType",
+   "show_arrow": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-07-05 13:21:07.983904",
+ "modified_by": "Administrator",
+ "module": "LilliputSchool",
+ "name": "Bus Management",
+ "owner": "Administrator",
+ "standard": 1,
+ "title": "Bus Management"
+}

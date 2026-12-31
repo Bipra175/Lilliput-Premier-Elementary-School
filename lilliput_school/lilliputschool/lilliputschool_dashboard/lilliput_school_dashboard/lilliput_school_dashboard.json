@@ -1,0 +1,64 @@
+{
+ "cards": [
+  {
+   "card": "Total Students"
+  },
+  {
+   "card": "Total Teachers"
+  },
+  {
+   "card": "Programs"
+  },
+  {
+   "card": "Courses"
+  },
+  {
+   "card": "Student Groups"
+  },
+  {
+   "card": "Assessment Plans"
+  },
+  {
+   "card": "Course Enrollments"
+  },
+  {
+   "card": "Today\u2019s Attendance"
+  },
+  {
+   "card": "Total Fee Collection"
+  },
+  {
+   "card": "Mark Entry Progress"
+  }
+ ],
+ "charts": [
+  {
+   "chart": "Student Growth",
+   "width": "Half"
+  },
+  {
+   "chart": "Course Enrollments",
+   "width": "Half"
+  },
+  {
+   "chart": "Student Attendance",
+   "width": "Half"
+  },
+  {
+   "chart": "Mark Entry",
+   "width": "Half"
+  }
+ ],
+ "creation": "2026-07-04 12:21:45.883861",
+ "dashboard_name": "Lilliput School Dashboard",
+ "docstatus": 0,
+ "doctype": "Dashboard",
+ "idx": 0,
+ "is_default": 0,
+ "is_standard": 1,
+ "modified": "2026-07-20 21:51:23.921569",
+ "modified_by": "Administrator",
+ "module": "LilliputSchool",
+ "name": "Lilliput School Dashboard",
+ "owner": "Administrator"
+}

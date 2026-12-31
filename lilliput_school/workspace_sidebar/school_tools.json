@@ -1,0 +1,53 @@
+{
+ "app": "lilliput_school",
+ "creation": "2026-07-01 16:33:28.709121",
+ "docstatus": 0,
+ "doctype": "Workspace Sidebar",
+ "header_icon": "a-arrow-up",
+ "idx": 0,
+ "items": [
+  {
+   "child": 0,
+   "collapsible": 1,
+   "icon": "building-2",
+   "indent": 0,
+   "keep_closed": 0,
+   "label": "School Profile",
+   "link_to": "School Profile",
+   "link_type": "DocType",
+   "show_arrow": 0,
+   "type": "Link"
+  },
+  {
+   "child": 0,
+   "collapsible": 1,
+   "icon": "calendar-clock",
+   "indent": 0,
+   "keep_closed": 0,
+   "label": "School Notice",
+   "link_to": "School Notice",
+   "link_type": "DocType",
+   "show_arrow": 0,
+   "type": "Link"
+  },
+  {
+   "child": 0,
+   "collapsible": 1,
+   "icon": "chart-bar-increasing",
+   "indent": 0,
+   "keep_closed": 0,
+   "label": "Student Report Generation Tool",
+   "link_to": "Student Report Generation Tool",
+   "link_type": "DocType",
+   "show_arrow": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-07-19 10:48:14.194239",
+ "modified_by": "Administrator",
+ "module": "Education",
+ "name": "School Tools",
+ "owner": "Administrator",
+ "standard": 1,
+ "title": "School Tools"
+}

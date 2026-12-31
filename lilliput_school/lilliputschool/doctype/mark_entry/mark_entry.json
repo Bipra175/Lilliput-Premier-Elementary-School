@@ -1,0 +1,148 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "MARK-ENTRY-.YYYY.-.#####",
+ "creation": "2026-07-17 12:41:35.148089",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "examination_section",
+  "academic_year",
+  "academic_term",
+  "assessment_group",
+  "assessment_plan",
+  "program",
+  "load_students",
+  "column_break_uzwa",
+  "student_group",
+  "course",
+  "exam_date",
+  "maximum_marks",
+  "theory_maximum",
+  "practical_maximum",
+  "students_section",
+  "students"
+ ],
+ "fields": [
+  {
+   "fieldname": "examination_section",
+   "fieldtype": "Section Break",
+   "label": "Examination"
+  },
+  {
+   "fieldname": "academic_year",
+   "fieldtype": "Link",
+   "label": "Academic Year",
+   "options": "Academic Year"
+  },
+  {
+   "fieldname": "academic_term",
+   "fieldtype": "Link",
+   "label": "Academic Term",
+   "options": "Academic Term"
+  },
+  {
+   "fieldname": "assessment_group",
+   "fieldtype": "Link",
+   "label": "Assessment Group",
+   "options": "Assessment Group"
+  },
+  {
+   "fieldname": "program",
+   "fieldtype": "Link",
+   "label": "Program",
+   "options": "Program"
+  },
+  {
+   "fieldname": "column_break_uzwa",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "student_group",
+   "fieldtype": "Link",
+   "label": "Student Group",
+   "options": "Student Group"
+  },
+  {
+   "fieldname": "course",
+   "fieldtype": "Link",
+   "label": "Course",
+   "options": "Course",
+   "read_only": 1
+  },
+  {
+   "fieldname": "exam_date",
+   "fieldtype": "Date",
+   "label": "Exam Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "students_section",
+   "fieldtype": "Section Break",
+   "label": "Students"
+  },
+  {
+   "fieldname": "students",
+   "fieldtype": "Table",
+   "label": "Students",
+   "options": "Mark Entry Detail"
+  },
+  {
+   "fieldname": "assessment_plan",
+   "fieldtype": "Link",
+   "label": "Assessment Plan",
+   "options": "Assessment Plan"
+  },
+  {
+   "fieldname": "load_students",
+   "fieldtype": "Button",
+   "label": "Load Students"
+  },
+  {
+   "fieldname": "maximum_marks",
+   "fieldtype": "Float",
+   "label": "Maximum Marks",
+   "read_only": 1
+  },
+  {
+   "fieldname": "theory_maximum",
+   "fieldtype": "Float",
+   "label": "Theory Maximum",
+   "read_only": 1
+  },
+  {
+   "fieldname": "practical_maximum",
+   "fieldtype": "Float",
+   "label": "Practical Maximum",
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-07-17 13:49:59.700795",
+ "modified_by": "Administrator",
+ "module": "LilliputSchool",
+ "name": "Mark Entry",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

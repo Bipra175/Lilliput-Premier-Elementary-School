@@ -1,0 +1,170 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "BUS-.####",
+ "creation": "2026-07-05 12:09:48.274041",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "vehicle_details_section",
+  "bus_id",
+  "license_plate_number",
+  "column_break_imku",
+  "bus_name",
+  "seating_capacity",
+  "vehicle_status",
+  "assigned_personnel_section",
+  "driver",
+  "bus_attendant__nanny",
+  "column_break_fxjx",
+  "driver_mobile",
+  "attendant_mobile",
+  "route_information_section",
+  "bus_route",
+  "other_details_section",
+  "vehicle_model",
+  "bus_photo",
+  "column_break_sssf",
+  "notes"
+ ],
+ "fields": [
+  {
+   "fieldname": "vehicle_details_section",
+   "fieldtype": "Section Break",
+   "label": "Vehicle Details"
+  },
+  {
+   "fieldname": "bus_id",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Bus ID",
+   "read_only": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "license_plate_number",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "License Plate Number"
+  },
+  {
+   "fieldname": "column_break_imku",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "bus_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Bus Name"
+  },
+  {
+   "fieldname": "seating_capacity",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Seating Capacity"
+  },
+  {
+   "fieldname": "vehicle_status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Vehicle Status",
+   "options": "Active\nIn Maintenance\nRetired"
+  },
+  {
+   "fieldname": "assigned_personnel_section",
+   "fieldtype": "Section Break",
+   "label": "Assigned Personnel"
+  },
+  {
+   "fieldname": "driver",
+   "fieldtype": "Link",
+   "label": "Driver",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "driver_mobile",
+   "fieldtype": "Data",
+   "label": "Driver Mobile"
+  },
+  {
+   "fieldname": "bus_attendant__nanny",
+   "fieldtype": "Link",
+   "label": "Bus Attendant / Nanny",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "attendant_mobile",
+   "fieldtype": "Data",
+   "label": "Attendant Mobile"
+  },
+  {
+   "fieldname": "column_break_fxjx",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "route_information_section",
+   "fieldtype": "Section Break",
+   "label": "Route Information"
+  },
+  {
+   "fieldname": "bus_route",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Bus Route",
+   "options": "Bus Route"
+  },
+  {
+   "fieldname": "other_details_section",
+   "fieldtype": "Section Break",
+   "label": "Other Details"
+  },
+  {
+   "fieldname": "vehicle_model",
+   "fieldtype": "Data",
+   "label": "Vehicle Model"
+  },
+  {
+   "fieldname": "bus_photo",
+   "fieldtype": "Attach Image",
+   "label": "Bus Photo"
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Small Text",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "column_break_sssf",
+   "fieldtype": "Column Break"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-07-05 13:11:38.620699",
+ "modified_by": "Administrator",
+ "module": "LilliputSchool",
+ "name": "Bus",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "bus_name"
+}

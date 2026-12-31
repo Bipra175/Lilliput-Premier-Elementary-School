@@ -1,0 +1,74 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-07-05 12:29:51.977883",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "stop_name",
+  "morning_pickup_time",
+  "landmark",
+  "column_break_ldrg",
+  "stop_order",
+  "afternoon_drop_time",
+  "distance_km"
+ ],
+ "fields": [
+  {
+   "fieldname": "stop_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Stop Name"
+  },
+  {
+   "fieldname": "morning_pickup_time",
+   "fieldtype": "Time",
+   "in_list_view": 1,
+   "label": "Morning Pickup Time"
+  },
+  {
+   "fieldname": "landmark",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Landmark"
+  },
+  {
+   "fieldname": "column_break_ldrg",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "stop_order",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Stop Order"
+  },
+  {
+   "fieldname": "afternoon_drop_time",
+   "fieldtype": "Time",
+   "in_list_view": 1,
+   "label": "Afternoon Drop Time"
+  },
+  {
+   "fieldname": "distance_km",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Distance (KM"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-07-05 13:03:43.588808",
+ "modified_by": "Administrator",
+ "module": "LilliputSchool",
+ "name": "Bus Route Stop",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

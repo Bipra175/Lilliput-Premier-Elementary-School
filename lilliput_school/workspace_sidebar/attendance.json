@@ -1,0 +1,53 @@
+{
+ "app": "lilliput_school",
+ "creation": "2026-07-01 16:13:26.543461",
+ "docstatus": 0,
+ "doctype": "Workspace Sidebar",
+ "header_icon": "alarm-clock-check",
+ "idx": 0,
+ "items": [
+  {
+   "child": 0,
+   "collapsible": 1,
+   "icon": "sticky-note",
+   "indent": 0,
+   "keep_closed": 0,
+   "label": "Student Attendance Tool",
+   "link_to": "Student Attendance Tool",
+   "link_type": "DocType",
+   "show_arrow": 0,
+   "type": "Link"
+  },
+  {
+   "child": 0,
+   "collapsible": 1,
+   "icon": "calendar-check",
+   "indent": 0,
+   "keep_closed": 0,
+   "label": "Student Attendance",
+   "link_to": "Student Attendance",
+   "link_type": "DocType",
+   "show_arrow": 0,
+   "type": "Link"
+  },
+  {
+   "child": 0,
+   "collapsible": 1,
+   "icon": "calendar-minus",
+   "indent": 0,
+   "keep_closed": 0,
+   "label": "Student Leave Application",
+   "link_to": "Student Leave Application",
+   "link_type": "DocType",
+   "show_arrow": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-07-19 10:57:20.883058",
+ "modified_by": "Administrator",
+ "module": "Education",
+ "name": "Attendance",
+ "owner": "Administrator",
+ "standard": 1,
+ "title": "Attendance"
+}

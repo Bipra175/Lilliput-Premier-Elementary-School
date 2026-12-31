@@ -1,0 +1,222 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:student",
+ "creation": "2026-07-16 23:00:15.908984",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "student_information_section",
+  "student",
+  "student_name",
+  "program",
+  "student_group",
+  "column_break_zsid",
+  "academic_year",
+  "academic_term",
+  "assessment_group",
+  "result_summary_section",
+  "results",
+  "total_maximum_marks",
+  "total_obtained_marks",
+  "percentage",
+  "gpa",
+  "final_grade",
+  "result_status",
+  "position",
+  "roll_no",
+  "attendance_section",
+  "school_days",
+  "present_days",
+  "absent_days",
+  "remarks_and_publication_section",
+  "remarks",
+  "result_published",
+  "result_publish_date",
+  "marks_locked"
+ ],
+ "fields": [
+  {
+   "fieldname": "student_information_section",
+   "fieldtype": "Section Break",
+   "label": "Student Information"
+  },
+  {
+   "fieldname": "student",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Student",
+   "options": "Student",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "student_name",
+   "fieldtype": "Data",
+   "label": "Student Name"
+  },
+  {
+   "fieldname": "program",
+   "fieldtype": "Link",
+   "label": "Program",
+   "options": "Program"
+  },
+  {
+   "fieldname": "student_group",
+   "fieldtype": "Link",
+   "label": "Student Group",
+   "options": "Student Group"
+  },
+  {
+   "fieldname": "column_break_zsid",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "academic_year",
+   "fieldtype": "Link",
+   "label": "Academic Year",
+   "options": "Academic Year"
+  },
+  {
+   "fieldname": "academic_term",
+   "fieldtype": "Link",
+   "label": "Academic Term",
+   "options": "Academic Term"
+  },
+  {
+   "fieldname": "assessment_group",
+   "fieldtype": "Link",
+   "label": "Assessment Group",
+   "options": "Assessment Group"
+  },
+  {
+   "fieldname": "result_summary_section",
+   "fieldtype": "Section Break",
+   "label": "Result Summary"
+  },
+  {
+   "fieldname": "total_obtained_marks",
+   "fieldtype": "Float",
+   "label": "Total Obtained Marks"
+  },
+  {
+   "fieldname": "percentage",
+   "fieldtype": "Percent",
+   "label": "Percentage"
+  },
+  {
+   "fieldname": "gpa",
+   "fieldtype": "Data",
+   "label": "GPA"
+  },
+  {
+   "fieldname": "final_grade",
+   "fieldtype": "Data",
+   "label": "Final Grade"
+  },
+  {
+   "fieldname": "result_status",
+   "fieldtype": "Select",
+   "label": "Result Status",
+   "options": "Pass\nFail\nPromoted\nWithheld\nAbsent"
+  },
+  {
+   "fieldname": "position",
+   "fieldtype": "Int",
+   "label": "Position"
+  },
+  {
+   "fieldname": "attendance_section",
+   "fieldtype": "Section Break",
+   "label": "Attendance"
+  },
+  {
+   "fieldname": "school_days",
+   "fieldtype": "Int",
+   "label": "School Days"
+  },
+  {
+   "fieldname": "present_days",
+   "fieldtype": "Int",
+   "label": "Present Days"
+  },
+  {
+   "fieldname": "absent_days",
+   "fieldtype": "Int",
+   "label": "Absent Days"
+  },
+  {
+   "fieldname": "remarks_and_publication_section",
+   "fieldtype": "Section Break",
+   "label": "Remarks and Publication"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  },
+  {
+   "default": "0",
+   "fieldname": "result_published",
+   "fieldtype": "Check",
+   "label": "Result Published"
+  },
+  {
+   "fieldname": "result_publish_date",
+   "fieldtype": "Date",
+   "label": "Result Publish Date"
+  },
+  {
+   "default": "0",
+   "fieldname": "marks_locked",
+   "fieldtype": "Check",
+   "label": "Marks Locked"
+  },
+  {
+   "fieldname": "results",
+   "fieldtype": "Table",
+   "label": "Results",
+   "options": "Final Report Card Subject"
+  },
+  {
+   "fieldname": "total_maximum_marks",
+   "fieldtype": "Float",
+   "label": "Total Maximum Marks"
+  },
+  {
+   "fieldname": "roll_no",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Roll Number",
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-07-18 22:41:21.217346",
+ "modified_by": "Administrator",
+ "module": "LilliputSchool",
+ "name": "Final Student Report Card",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

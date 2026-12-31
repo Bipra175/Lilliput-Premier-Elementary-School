@@ -1,0 +1,79 @@
+{
+ "add_total_row": 0,
+ "add_translate_data": 0,
+ "columns": [],
+ "creation": "2026-07-24 13:25:48.477137",
+ "disabled": 0,
+ "docstatus": 0,
+ "doctype": "Report",
+ "filters": [
+  {
+   "fieldname": "academic_year",
+   "fieldtype": "Link",
+   "label": "Academic Year",
+   "mandatory": 1,
+   "options": "Academic Year",
+   "wildcard_filter": 0
+  },
+  {
+   "fieldname": "academic_term",
+   "fieldtype": "Link",
+   "label": "Academic Term",
+   "mandatory": 1,
+   "options": "Academic Term",
+   "wildcard_filter": 0
+  },
+  {
+   "fieldname": "assessment_group",
+   "fieldtype": "Link",
+   "label": "Assessment Group",
+   "mandatory": 1,
+   "options": "Assessment Group",
+   "wildcard_filter": 0
+  },
+  {
+   "fieldname": "program",
+   "fieldtype": "Link",
+   "label": "Program",
+   "mandatory": 1,
+   "options": "Program",
+   "wildcard_filter": 0
+  },
+  {
+   "fieldname": "student_group",
+   "fieldtype": "Link",
+   "label": "Student Group",
+   "mandatory": 1,
+   "options": "Student Group",
+   "wildcard_filter": 0
+  },
+  {
+   "fieldname": "student",
+   "fieldtype": "Link",
+   "label": "Student",
+   "mandatory": 0,
+   "options": "Student",
+   "wildcard_filter": 0
+  }
+ ],
+ "idx": 0,
+ "is_standard": "Yes",
+ "letter_head": null,
+ "modified": "2026-07-24 13:59:02.534841",
+ "modified_by": "Administrator",
+ "module": "LilliputSchool",
+ "name": "Exam Result Report",
+ "owner": "Administrator",
+ "prepared_report": 0,
+ "query": "SELECT\r\n    report_card.student AS \"Student:Link/Student:150\",\r\n    report_card.student_name AS \"Student Name:Data:180\",\r\n    report_card.roll_no AS \"Roll No:Data:80\",\r\n    report_card.program AS \"Program:Link/Program:120\",\r\n    report_card.student_group AS \"Student Group:Link/Student Group:130\",\r\n    report_card.academic_year AS \"Academic Year:Link/Academic Year:120\",\r\n    report_card.academic_term AS \"Academic Term:Link/Academic Term:150\",\r\n    report_card.assessment_group AS \"Assessment Group:Link/Assessment Group:130\",\r\n    report_card.total_maximum_marks AS \"Maximum Marks:Float:120\",\r\n    report_card.total_obtained_marks AS \"Obtained Marks:Float:125\",\r\n    report_card.percentage AS \"Percentage:Percent:105\",\r\n    report_card.gpa AS \"GPA:Data:80\",\r\n    report_card.final_grade AS \"Final Grade:Data:100\",\r\n    report_card.result_status AS \"Result Status:Data:100\",\r\n    report_card.position AS \"Position:Int:80\"\r\nFROM\r\n    `tabFinal Student Report Card` AS report_card\r\nWHERE\r\n    report_card.academic_year = %(academic_year)s\r\n    AND report_card.academic_term = %(academic_term)s\r\n    AND report_card.assessment_group = %(assessment_group)s\r\n    AND report_card.program = %(program)s\r\n    AND report_card.student_group = %(student_group)s\r\nORDER BY\r\n    CASE\r\n        WHEN report_card.position IS NULL\r\n            OR report_card.position = 0\r\n        THEN 999999\r\n        ELSE report_card.position\r\n    END ASC,\r\n    CAST(report_card.roll_no AS UNSIGNED) ASC",
+ "ref_doctype": "Final Student Report Card",
+ "reference_report": "",
+ "report_name": "Exam Result Report",
+ "report_type": "Query Report",
+ "roles": [
+  {
+   "role": "System Manager"
+  }
+ ],
+ "timeout": 0
+}

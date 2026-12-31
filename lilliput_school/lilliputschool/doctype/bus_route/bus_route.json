@@ -1,0 +1,108 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:route_id",
+ "creation": "2026-07-05 12:19:21.267752",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "route_details_section",
+  "route_id",
+  "morning_pickup_time",
+  "afternoon_drop_time",
+  "status",
+  "assigned_bus",
+  "column_break_imxr",
+  "route_name",
+  "route_area",
+  "route_stops"
+ ],
+ "fields": [
+  {
+   "fieldname": "route_details_section",
+   "fieldtype": "Section Break",
+   "label": "Route Details"
+  },
+  {
+   "fieldname": "route_id",
+   "fieldtype": "Data",
+   "label": "Route ID",
+   "unique": 1
+  },
+  {
+   "fieldname": "route_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Route Name"
+  },
+  {
+   "fieldname": "route_area",
+   "fieldtype": "Small Text",
+   "label": "Route Area"
+  },
+  {
+   "fieldname": "morning_pickup_time",
+   "fieldtype": "Time",
+   "in_list_view": 1,
+   "label": "Morning Pickup Time"
+  },
+  {
+   "fieldname": "afternoon_drop_time",
+   "fieldtype": "Time",
+   "in_list_view": 1,
+   "label": "Afternoon Drop Time"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Status",
+   "options": "Active\nInactive"
+  },
+  {
+   "fieldname": "column_break_imxr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "route_stops",
+   "fieldtype": "Table",
+   "label": "Route Stops",
+   "options": "Bus Route Stop"
+  },
+  {
+   "fieldname": "assigned_bus",
+   "fieldtype": "Link",
+   "label": "Assigned Bus",
+   "options": "Bus"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-07-27 16:37:24.388970",
+ "modified_by": "Administrator",
+ "module": "LilliputSchool",
+ "name": "Bus Route",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "route_name"
+}

@@ -1,0 +1,187 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-07-08 14:24:36.288553",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "school_information_section",
+  "school_name",
+  "principal_name",
+  "school_email",
+  "column_break_aeun",
+  "school_code",
+  "school_phone",
+  "school_website",
+  "school_contact_information_section",
+  "school_address",
+  "school_logo",
+  "infrastructure_information_section",
+  "total_classrooms",
+  "computer_lab",
+  "column_break_ofp2",
+  "science_lab",
+  "library",
+  "sanitation_information_section",
+  "male_student_toilets",
+  "staff_toilets",
+  "column_break_hlkh",
+  "female_student_toilets",
+  "running_water_points"
+ ],
+ "fields": [
+  {
+   "fieldname": "school_information_section",
+   "fieldtype": "Section Break",
+   "label": "School Information"
+  },
+  {
+   "fieldname": "school_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "School Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "principal_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Principal Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "school_email",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "School Email",
+   "options": "Email",
+   "reqd": 1
+  },
+  {
+   "fieldname": "school_address",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "School Address",
+   "reqd": 1
+  },
+  {
+   "fieldname": "school_logo",
+   "fieldtype": "Attach Image",
+   "label": "School Logo"
+  },
+  {
+   "fieldname": "column_break_aeun",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "school_code",
+   "fieldtype": "Data",
+   "label": "School Code",
+   "reqd": 1
+  },
+  {
+   "fieldname": "school_phone",
+   "fieldtype": "Data",
+   "label": "School Phone",
+   "reqd": 1
+  },
+  {
+   "fieldname": "school_website",
+   "fieldtype": "Data",
+   "label": "School Website"
+  },
+  {
+   "fieldname": "school_contact_information_section",
+   "fieldtype": "Section Break",
+   "label": "School Contact Information"
+  },
+  {
+   "fieldname": "infrastructure_information_section",
+   "fieldtype": "Section Break",
+   "label": "Infrastructure Information"
+  },
+  {
+   "fieldname": "total_classrooms",
+   "fieldtype": "Int",
+   "label": "Total Classrooms",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "computer_lab",
+   "fieldtype": "Check",
+   "label": "Computer Lab"
+  },
+  {
+   "fieldname": "column_break_ofp2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "science_lab",
+   "fieldtype": "Check",
+   "label": "Science Lab"
+  },
+  {
+   "default": "0",
+   "fieldname": "library",
+   "fieldtype": "Check",
+   "label": "Library Available"
+  },
+  {
+   "fieldname": "sanitation_information_section",
+   "fieldtype": "Section Break",
+   "label": "Sanitation Information"
+  },
+  {
+   "fieldname": "male_student_toilets",
+   "fieldtype": "Int",
+   "label": "Male Student Toilets"
+  },
+  {
+   "fieldname": "female_student_toilets",
+   "fieldtype": "Int",
+   "label": "Female Student Toilets"
+  },
+  {
+   "fieldname": "staff_toilets",
+   "fieldtype": "Int",
+   "label": "Staff Toilets"
+  },
+  {
+   "fieldname": "running_water_points",
+   "fieldtype": "Int",
+   "label": "Running Water Points"
+  },
+  {
+   "fieldname": "column_break_hlkh",
+   "fieldtype": "Column Break"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-07-12 12:57:41.998574",
+ "modified_by": "Administrator",
+ "module": "LilliputSchool",
+ "name": "School Profile",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

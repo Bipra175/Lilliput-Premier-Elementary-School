@@ -1,0 +1,109 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-07-13 15:51:21.907769",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "notice_details_section",
+  "notice_title",
+  "notice_message",
+  "send_to",
+  "student",
+  "column_break_gwzm",
+  "status",
+  "sent_on",
+  "student_group",
+  "send_sms"
+ ],
+ "fields": [
+  {
+   "fieldname": "notice_details_section",
+   "fieldtype": "Section Break",
+   "label": "Notice Details"
+  },
+  {
+   "fieldname": "notice_title",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Notice Title",
+   "reqd": 1
+  },
+  {
+   "fieldname": "notice_message",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Notice Message",
+   "reqd": 1
+  },
+  {
+   "fieldname": "send_to",
+   "fieldtype": "Select",
+   "label": "Send To",
+   "options": "All Parents\nStudent Group\nSpecific Student"
+  },
+  {
+   "depends_on": "eval:doc.send_to==\"Specific Student\"",
+   "fieldname": "student",
+   "fieldtype": "Link",
+   "label": "Student",
+   "options": "Student"
+  },
+  {
+   "fieldname": "column_break_gwzm",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Draft",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Draft\nSent\nFailed",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sent_on",
+   "fieldtype": "Datetime",
+   "label": "Sent On",
+   "read_only": 1
+  },
+  {
+   "fieldname": "student_group",
+   "fieldtype": "Link",
+   "label": "Student Group",
+   "options": "Student Group"
+  },
+  {
+   "fieldname": "send_sms",
+   "fieldtype": "Button",
+   "label": "Send SMS"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-07-13 16:05:39.611797",
+ "modified_by": "Administrator",
+ "module": "LilliputSchool",
+ "name": "School Notice",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

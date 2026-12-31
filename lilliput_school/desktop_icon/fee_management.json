@@ -1,0 +1,21 @@
+{
+ "app": "lilliput_school",
+ "bg_color": "gray",
+ "creation": "2026-07-01 16:03:25.645873",
+ "docstatus": 0,
+ "doctype": "Desktop Icon",
+ "hidden": 0,
+ "icon_image": "/files/clock.png",
+ "icon_type": "Link",
+ "idx": 6,
+ "label": "Fee Management",
+ "link_to": "Fee Management",
+ "link_type": "Workspace Sidebar",
+ "modified": "2026-07-04 22:09:38.128127",
+ "modified_by": "Administrator",
+ "name": "Fee Management",
+ "owner": "Administrator",
+ "restrict_removal": 0,
+ "roles": [],
+ "standard": 1
+}

@@ -1,0 +1,79 @@
+{
+ "add_total_row": 0,
+ "add_translate_data": 0,
+ "columns": [],
+ "creation": "2026-07-24 16:27:51.376387",
+ "disabled": 0,
+ "docstatus": 0,
+ "doctype": "Report",
+ "filters": [
+  {
+   "fieldname": "academic_year",
+   "fieldtype": "Link",
+   "label": "Academic Year",
+   "mandatory": 1,
+   "options": "Academic Year",
+   "wildcard_filter": 0
+  },
+  {
+   "fieldname": "academic_term",
+   "fieldtype": "Link",
+   "label": "Academic Term",
+   "mandatory": 1,
+   "options": "Academic Term",
+   "wildcard_filter": 0
+  },
+  {
+   "fieldname": "assessment_group",
+   "fieldtype": "Link",
+   "label": "Assessment Group",
+   "mandatory": 1,
+   "options": "Assessment Group",
+   "wildcard_filter": 0
+  },
+  {
+   "fieldname": "program",
+   "fieldtype": "Link",
+   "label": "Program",
+   "mandatory": 1,
+   "options": "Program",
+   "wildcard_filter": 0
+  },
+  {
+   "fieldname": "student_group",
+   "fieldtype": "Link",
+   "label": "Student Group",
+   "mandatory": 1,
+   "options": "Student Group",
+   "wildcard_filter": 0
+  },
+  {
+   "fieldname": "course",
+   "fieldtype": "Link",
+   "label": "Course",
+   "mandatory": 1,
+   "options": "Course",
+   "wildcard_filter": 0
+  }
+ ],
+ "idx": 0,
+ "is_standard": "Yes",
+ "letter_head": null,
+ "modified": "2026-07-24 16:45:47.432403",
+ "modified_by": "Administrator",
+ "module": "LilliputSchool",
+ "name": "Subject-wise Result Report",
+ "owner": "Administrator",
+ "prepared_report": 0,
+ "query": "SELECT\r\n    me.student AS \"Student:Link/Student:160\",\r\n    me.student_name AS \"Student Name:Data:180\",\r\n    me.roll_no AS \"Roll No:Data:80\",\r\n    parent.course AS \"Subject:Link/Course:180\",\r\n    me.theory_marks AS \"Theory Marks:Float:100\",\r\n    me.practical_marks AS \"Practical Marks:Float:110\",\r\n    me.total_marks AS \"Total Marks:Float:100\",\r\n    me.grade AS \"Grade:Data:80\"\r\n\r\nFROM\r\n    `tabMark Entry Detail` me\r\n\r\nINNER JOIN\r\n    `tabMark Entry` parent\r\nON\r\n    me.parent = parent.name\r\n\r\nWHERE\r\n    parent.academic_year = %(academic_year)s\r\n    AND parent.academic_term = %(academic_term)s\r\n    AND parent.assessment_group = %(assessment_group)s\r\n    AND parent.program = %(program)s\r\n    AND parent.student_group = %(student_group)s\r\n    AND parent.course = %(course)s\r\n\r\nORDER BY\r\n    me.roll_no ASC;",
+ "ref_doctype": "Mark Entry",
+ "reference_report": "",
+ "report_name": "Subject-wise Result Report",
+ "report_type": "Query Report",
+ "roles": [
+  {
+   "role": "System Manager"
+  }
+ ],
+ "timeout": 0
+}
